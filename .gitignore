@@ -26,12 +26,6 @@ env/
 *.pem
 *.key
 
-# Claude Code tooling (not shipped)
-.claude/
-CLAUDE.md
-CLAUDE.local.md
-AGENTS.md
-
 # OS / editor
 .DS_Store
 Thumbs.db
